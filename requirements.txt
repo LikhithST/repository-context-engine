@@ -1,0 +1,18 @@
+# Vector Database
+chromadb
+
+# Embeddings & NLP
+sentence-transformers
+langchain
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+langchain-community
+langchain-ollama
+# Utilities
+python-dotenv
+pypdf      # If you plan to use PDF documents
+tiktoken   # For token counting (if using OpenAI)
+
+# LLM Provider (Optional - for the 'Generation' step)
+openai
